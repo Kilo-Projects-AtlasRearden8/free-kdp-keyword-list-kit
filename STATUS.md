@@ -61,6 +61,8 @@ offline.
 - Word counts (readable text, markdown syntax stripped): choosing-kdp-keywords
   3588, kdp-categories-explained 3176, using-the-worksheet 3083. All above the
   3000-word guide requirement.
+- README includes a Usage section with copy-paste commands and credits
+  Asdale Dynamics, LLC.
 - No secrets, API keys, or personal data in any file.
 - No `.github/workflows` files present.
 
