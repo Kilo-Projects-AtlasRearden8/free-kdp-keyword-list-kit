@@ -1,0 +1,6 @@
+Problem: Self-published authors on Amazon KDP need effective keywords for their book listings, but paid keyword research tools cost $50-$100+/month and guessing wastes all seven keyword slots. Example: Maya just published her first KDP paperback romance novel and has seven keyword fields to fill; she types generic phrases like "romance novel" into Amazon's search bar by hand, can't tell which phrases real readers actually search, and gets zero organic sales because her keywords are too competitive and untargeted.
+Who: Indie authors who publish romance, mystery, and nonfiction on Amazon KDP and today either pay for keyword tools or guess blindly.
+Today: They manually type phrases into Amazon's search bar one at a time, jot autocomplete suggestions in a notebook, and cross-reference Amazon's dry category code PDF—slow, error-prone, and they forget which terms they already tried.
+Alternatives: Publisher Rocket ($97 one-time paid desktop tool; no free printable worksheet and costs money upfront) and Amazon's official KDP categories help page (a bare list of category codes with no keyword suggestions or beginner guidance).
+Why this wins: Completely free, printable worksheets plus ready-to-use starter keyword lists by genre that authors can copy-paste straight into KDP, no account, credit card, or paid tool required.
+VERDICT: BUILD
